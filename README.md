@@ -19,6 +19,8 @@
 
 
 ## Project Overview
+This is a team coursework project. Individual responsibilities are recorded above. The released script reproduces data preprocessing; it does not rerun the complete model-training, explanation, or calibration analysis. This educational analysis is not a validated clinical tool.
+
 This project aims to predict 30-day hospital readmissions using the UCI Diabetes 130-Hospital dataset. We compare traditional ML models (Logistic Regression, Random Forest) and ensemble models (XGBoost) with explainability tools such as SHAP and LIME.
 
 
@@ -28,7 +30,7 @@ hospital-readmission-prediction/
 │
 ├── data/
 │   ├── processed/               # Binger - cleaned data  
-│   └── row/                     # Binger - original datasets
+│   └── raw/                     # Binger - original datasets
 │
 ├── docs/
 │   ├── final_report/            # All - final report (Dec 4)
@@ -63,7 +65,7 @@ hospital-readmission-prediction/
 ### 1. Clone the Repository
 ```bash
 git clone https://github.com/bing-er/hospital-readmission-prediction.git
-cd pathfinding-iptimization
+cd hospital-readmission-prediction
 ```
 
 ### 2. Set Up Environment
@@ -74,8 +76,8 @@ venv\Scripts\activate           # (Windows)
 pip install -r requirements.txt
 ```
 
-### 3. Run Algorithms
-Run individual algorithms:
+### 3. Run Data Preprocessing
+Run the preprocessing script from the repository root:
 ```
 python src/data_preprocessing.py
 ```
@@ -95,7 +97,7 @@ python src/data_preprocessing.py
 |:--|:-----------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------|
 | **Binger** | Write Sections 3 (Dataset) and 4 (Methodology)                                                                                                             | Create, compile and format the final report in Overleaf.                    |
 | **Savina** | Write Section 5 (Experiments)                                                                                                                              | Review Abstract & Expected Results for technical clarity.                   |
-| **Yansong** | Write Sections Abstract, 1 (Introduction), 2 (Related Work), 6 (Results and Discussion), 7 (Conclusion), 8 (Ruture Work)                                   | Insert SHAP/LIME visuals (concept diagrams) and ensure citation formatting. |
+| **Yansong** | Write Sections Abstract, 1 (Introduction), 2 (Related Work), 6 (Results and Discussion), 7 (Conclusion), 8 (Future Work)                                   | Insert SHAP/LIME visuals (concept diagrams) and ensure citation formatting. |
 
 
 ## Project Timeline
@@ -127,5 +129,5 @@ python src/data_preprocessing.py
 
 ## 📜 License
 
-This project is developed for **educational purposes** under the **BCIT COMP 9060 – Applied Algorithm Analysis** course.  
+This project is developed for **educational purposes** under the **BCIT COMP 9170 – Data Science** course.  
 Licensed under the [MIT License](LICENSE).
